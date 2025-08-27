@@ -5,6 +5,7 @@
 Growchief has been tested on:
 - Windows
 - MacOS
+
 (If you do not have one of those, you may receive degraded support.)
 
 ## Requirements
