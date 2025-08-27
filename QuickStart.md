@@ -13,7 +13,7 @@ Growchief has been tested on:
 Before installing Growchief, ensure you have the following:
 - Docker and Docker Compose ([Installation guide](https://docs.docker.com/engine/install/))
 - Git
-- The following ports available: 5002, 9200, 5432, 7233, 8080
+- The following ports available: 5002, 8080
 
 ## Setup
 
